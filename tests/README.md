@@ -1,14 +1,15 @@
-# tests/ — тесты
+# tests/ — автоматические тесты
 
-**Владелец:** общее (каждый пишет тесты на свой модуль)
+- `test_parser.py` — PDF, DOCX, TXT, кодировки и ошибки.
+- `test_classifier.py` — конфигурируемая классификация top-3.
+- `test_ner.py` — сущности HR-профиля.
+- `test_keywords.py` — TF-IDF и fallback.
+- `test_grouping.py` — нормализация и ручные группы.
+- `test_storage.py` — SQLite и экспорт.
+- `test_processing.py` — полный конвейер обработки пакета.
 
-## Файлы
-- `test_parser.py` — Dev 1
-- `test_classifier.py` — Dev 2
-- `test_ner.py` — Dev 2
-- `test_storage.py` — Dev 1
-- `test_grouping.py` — Dev 1
+Запуск:
 
-## Запуск
 ```bash
-pytest tests/
+pytest
+```

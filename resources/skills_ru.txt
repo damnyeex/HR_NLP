@@ -1,0 +1,98 @@
+Python
+Java
+Kotlin
+JavaScript
+TypeScript
+C++
+C#
+.NET
+SQL
+PostgreSQL
+MySQL
+SQLite
+Oracle
+MongoDB
+Redis
+Git
+Docker
+Kubernetes
+Linux
+Windows
+Android
+iOS
+Swift
+Dart
+Flutter
+React
+Angular
+Vue
+Node.js
+Django
+FastAPI
+Flask
+Spring
+Spring Boot
+REST API
+GraphQL
+HTTP
+HTML
+CSS
+XML
+JSON
+Figma
+Adobe Photoshop
+Adobe Illustrator
+Excel
+Power BI
+Tableau
+1C
+1С
+SAP
+CRM
+ERP
+UML
+BPMN
+Agile
+Scrum
+Kanban
+Jira
+Confluence
+YouTrack
+Postman
+JUnit
+pytest
+Selenium
+Appium
+Playwright
+Cypress
+GitLab CI
+Jenkins
+CI/CD
+Machine Learning
+машинное обучение
+NLP
+обработка естественного языка
+PyTorch
+TensorFlow
+scikit-learn
+Pandas
+NumPy
+OpenCV
+математическая статистика
+анализ данных
+A/B тестирование
+тестирование API
+ручное тестирование
+автоматизация тестирования
+управление проектами
+бизнес-анализ
+системный анализ
+техническая документация
+финансовый анализ
+бухгалтерский учет
+кадровое делопроизводство
+подбор персонала
+рекрутинг
+коммуникация
+переговоры
+управление командой
