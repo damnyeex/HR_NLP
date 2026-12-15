@@ -1,0 +1,26 @@
+[project]
+name = "hr-nlp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sergey", email = "aleksei87-2010@mail.ru" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "contextifier>=0.9.0",
+    "natasha>=1.6.0",
+    "pandas>=3.1.2",
+    "platformdirs>=4.15.1",
+    "pyinstaller>=6.22.3",
+    "pyside6>=6.12.1",
+    "pytest>=9.2.0",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+hr-nlp = "hr_nlp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"

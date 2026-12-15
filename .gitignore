@@ -1,0 +1,5 @@
+.venv/
+build/
+dist/
+*.spec          # или коммитить только финальный build.spec
+__pycache__/
