@@ -1,5 +1,25 @@
+# окружение и сборка
 .venv/
 build/
 dist/
-*.spec          # или коммитить только финальный build.spec
 __pycache__/
+*.pyc
+test_app.spec
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# данные
+data/*.pdf
+data/*.docx
+data/*.txt
+!data/sample_*
+
+# логи и временные
+*.log
+*.tmp
